@@ -1,0 +1,13 @@
+# BinCheck AU
+
+> Independent guide to Australian council bin rules, item by item, traced to official council guides. Not a government or council website.
+
+Coverage: 88 of about 544 councils, 3245 item answers, latest checked 2026-12-11. Items not listed for a council are never guessed.
+
+## Key pages
+
+- [Find an item](https://bincheckau.example/): search item answers by council
+- [Coverage map](https://bincheckau.example/coverage/): which councils are covered
+- [About and data sources](https://bincheckau.example/about/): sourcing method and official sources
+- [Sitemap](https://bincheckau.example/sitemap.xml): every council, item, and council-item page
+- [Full index](https://bincheckau.example/llms-full.txt): every covered council and item page

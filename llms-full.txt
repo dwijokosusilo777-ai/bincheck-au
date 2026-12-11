@@ -1,0 +1,231 @@
+# BinCheck AU — full index
+
+> Independent guide to Australian council bin rules, item by item, traced to official council guides. Not a government or council website.
+
+Coverage: 88 of about 544 councils, 3245 item answers, latest checked 2026-12-11. Bin rules differ by council; the same item can belong in different bins in different councils. Items not listed for a council are never guessed, and general state guidance is never presented as a council's rule.
+
+## Councils covered (88)
+
+- [ACT City Services (Canberra), ACT](https://bincheckau.example/council/act-canberra/): 31 item answers, official guide checked 2026-12-11
+- [Bayside Council, NSW](https://bincheckau.example/council/bayside-nsw/): 32 item answers, official guide checked 2026-12-11
+- [Blacktown City Council, NSW](https://bincheckau.example/council/blacktown-nsw/): 26 item answers, official guide checked 2026-12-11
+- [Camden Council, NSW](https://bincheckau.example/council/camden-nsw/): 45 item answers, official guide checked 2026-12-11
+- [Campbelltown City Council, NSW](https://bincheckau.example/council/campbelltown-nsw/): 48 item answers, official guide checked 2026-12-11
+- [Central Coast Council, NSW](https://bincheckau.example/council/central-coast-nsw/): 32 item answers, official guide checked 2026-12-11
+- [City of Canterbury-Bankstown, NSW](https://bincheckau.example/council/canterbury-bankstown-nsw/): 22 item answers, official guide checked 2026-12-11
+- [City of Newcastle, NSW](https://bincheckau.example/council/newcastle-nsw/): 35 item answers, official guide checked 2026-12-11
+- [City of Parramatta, NSW](https://bincheckau.example/council/parramatta-nsw/): 25 item answers, official guide checked 2026-12-11
+- [City of Ryde, NSW](https://bincheckau.example/council/ryde-nsw/): 54 item answers, official guide checked 2026-12-11
+- [City of Sydney, NSW](https://bincheckau.example/council/sydney-nsw/): 27 item answers, official guide checked 2026-12-11
+- [Cumberland Council, NSW](https://bincheckau.example/council/cumberland-nsw/): 39 item answers, official guide checked 2026-12-11
+- [Fairfield City Council, NSW](https://bincheckau.example/council/fairfield-nsw/): 32 item answers, official guide checked 2026-12-11
+- [Georges River Council, NSW](https://bincheckau.example/council/georges-river-nsw/): 44 item answers, official guide checked 2026-12-11
+- [Hornsby Shire Council, NSW](https://bincheckau.example/council/hornsby-nsw/): 49 item answers, official guide checked 2026-12-11
+- [Inner West Council, NSW](https://bincheckau.example/council/inner-west-nsw/): 37 item answers, official guide checked 2026-12-10
+- [Ku-ring-gai Council, NSW](https://bincheckau.example/council/ku-ring-gai-nsw/): 38 item answers, official guide checked 2026-12-11
+- [Lake Macquarie City Council, NSW](https://bincheckau.example/council/lake-macquarie-nsw/): 43 item answers, official guide checked 2026-12-11
+- [Liverpool City Council, NSW](https://bincheckau.example/council/liverpool-nsw/): 35 item answers, official guide checked 2026-12-11
+- [North Sydney Council, NSW](https://bincheckau.example/council/north-sydney-nsw/): 41 item answers, official guide checked 2026-12-11
+- [Northern Beaches Council, NSW](https://bincheckau.example/council/northern-beaches-nsw/): 38 item answers, official guide checked 2026-12-11
+- [Penrith City Council, NSW](https://bincheckau.example/council/penrith-nsw/): 46 item answers, official guide checked 2026-12-11
+- [Randwick City Council, NSW](https://bincheckau.example/council/randwick-nsw/): 37 item answers, official guide checked 2026-12-11
+- [Sutherland Shire Council, NSW](https://bincheckau.example/council/sutherland-shire-nsw/): 43 item answers, official guide checked 2026-12-11
+- [The Hills Shire Council, NSW](https://bincheckau.example/council/hills-nsw/): 42 item answers, official guide checked 2026-12-11
+- [Willoughby City Council, NSW](https://bincheckau.example/council/willoughby-nsw/): 38 item answers, official guide checked 2026-12-11
+- [Wollongong City Council, NSW](https://bincheckau.example/council/wollongong-nsw/): 45 item answers, official guide checked 2026-12-11
+- [Alice Springs Town Council, NT](https://bincheckau.example/council/alice-springs-nt/): 25 item answers, official guide checked 2026-12-11
+- [City of Darwin, NT](https://bincheckau.example/council/darwin-nt/): 36 item answers, official guide checked 2026-12-11
+- [City of Palmerston, NT](https://bincheckau.example/council/palmerston-nt/): 29 item answers, official guide checked 2026-12-11
+- [Brisbane City Council, QLD](https://bincheckau.example/council/brisbane-qld/): 32 item answers, official guide checked 2026-12-10
+- [Cairns Regional Council, QLD](https://bincheckau.example/council/cairns-qld/): 29 item answers, official guide checked 2026-12-11
+- [City of Gold Coast, QLD](https://bincheckau.example/council/gold-coast-qld/): 30 item answers, official guide checked 2026-12-11
+- [City of Moreton Bay, QLD](https://bincheckau.example/council/moreton-bay-qld/): 33 item answers, official guide checked 2026-12-11
+- [Ipswich City Council, QLD](https://bincheckau.example/council/ipswich-qld/): 28 item answers, official guide checked 2026-12-11
+- [Logan City Council, QLD](https://bincheckau.example/council/logan-qld/): 35 item answers, official guide checked 2026-12-11
+- [Mackay Regional Council, QLD](https://bincheckau.example/council/mackay-qld/): 39 item answers, official guide checked 2026-12-11
+- [Redland City Council, QLD](https://bincheckau.example/council/redland-qld/): 25 item answers, official guide checked 2026-12-11
+- [Sunshine Coast Council, QLD](https://bincheckau.example/council/sunshine-coast-qld/): 36 item answers, official guide checked 2026-12-11
+- [Toowoomba Regional Council, QLD](https://bincheckau.example/council/toowoomba-qld/): 26 item answers, official guide checked 2026-12-11
+- [Townsville City Council, QLD](https://bincheckau.example/council/townsville-qld/): 23 item answers, official guide checked 2026-12-11
+- [City of Adelaide, SA](https://bincheckau.example/council/adelaide-sa/): 24 item answers, official guide checked 2026-12-11
+- [City of Charles Sturt, SA](https://bincheckau.example/council/charles-sturt-sa/): 24 item answers, official guide checked 2026-12-11
+- [City of Marion, SA](https://bincheckau.example/council/marion-sa/): 48 item answers, official guide checked 2026-12-11
+- [City of Onkaparinga, SA](https://bincheckau.example/council/onkaparinga-sa/): 34 item answers, official guide checked 2026-12-11
+- [City of Playford, SA](https://bincheckau.example/council/playford-sa/): 29 item answers, official guide checked 2026-12-11
+- [City of Port Adelaide Enfield, SA](https://bincheckau.example/council/port-adelaide-enfield-sa/): 31 item answers, official guide checked 2026-12-11
+- [City of Salisbury, SA](https://bincheckau.example/council/salisbury-sa/): 29 item answers, official guide checked 2026-12-11
+- [City of Tea Tree Gully, SA](https://bincheckau.example/council/tea-tree-gully-sa/): 36 item answers, official guide checked 2026-12-11
+- [City of Hobart, TAS](https://bincheckau.example/council/hobart-tas/): 50 item answers, official guide checked 2026-12-11
+- [City of Launceston, TAS](https://bincheckau.example/council/launceston-tas/): 30 item answers, official guide checked 2026-12-11
+- [Clarence City Council, TAS](https://bincheckau.example/council/clarence-tas/): 30 item answers, official guide checked 2026-12-11
+- [Glenorchy City Council, TAS](https://bincheckau.example/council/glenorchy-tas/): 30 item answers, official guide checked 2026-12-11
+- [Brimbank City Council, VIC](https://bincheckau.example/council/brimbank-vic/): 76 item answers, official guide checked 2026-12-11
+- [City of Ballarat, VIC](https://bincheckau.example/council/ballarat-vic/): 32 item answers, official guide checked 2026-12-11
+- [City of Boroondara, VIC](https://bincheckau.example/council/boroondara-vic/): 40 item answers, official guide checked 2026-12-11
+- [City of Casey, VIC](https://bincheckau.example/council/casey-vic/): 29 item answers, official guide checked 2026-12-11
+- [City of Greater Bendigo, VIC](https://bincheckau.example/council/greater-bendigo-vic/): 47 item answers, official guide checked 2026-12-11
+- [City of Greater Dandenong, VIC](https://bincheckau.example/council/greater-dandenong-vic/): 31 item answers, official guide checked 2026-12-11
+- [City of Greater Geelong, VIC](https://bincheckau.example/council/greater-geelong-vic/): 36 item answers, official guide checked 2026-12-11
+- [City of Kingston, VIC](https://bincheckau.example/council/kingston-vic/): 40 item answers, official guide checked 2026-12-11
+- [City of Melbourne, VIC](https://bincheckau.example/council/city-of-melbourne-vic/): 64 item answers, official guide checked 2026-12-10
+- [City of Melton, VIC](https://bincheckau.example/council/melton-vic/): 38 item answers, official guide checked 2026-12-11
+- [City of Monash, VIC](https://bincheckau.example/council/monash-vic/): 50 item answers, official guide checked 2026-12-11
+- [City of Port Phillip, VIC](https://bincheckau.example/council/port-phillip-vic/): 36 item answers, official guide checked 2026-12-11
+- [City of Stonnington, VIC](https://bincheckau.example/council/stonnington-vic/): 56 item answers, official guide checked 2026-12-11
+- [City of Whitehorse, VIC](https://bincheckau.example/council/whitehorse-vic/): 40 item answers, official guide checked 2026-12-11
+- [City of Whittlesea, VIC](https://bincheckau.example/council/whittlesea-vic/): 42 item answers, official guide checked 2026-12-11
+- [Darebin City Council, VIC](https://bincheckau.example/council/darebin-vic/): 38 item answers, official guide checked 2026-12-11
+- [Frankston City Council, VIC](https://bincheckau.example/council/frankston-vic/): 31 item answers, official guide checked 2026-12-11
+- [Glen Eira City Council, VIC](https://bincheckau.example/council/glen-eira-vic/): 46 item answers, official guide checked 2026-12-11
+- [Hume City Council, VIC](https://bincheckau.example/council/hume-vic/): 41 item answers, official guide checked 2026-12-11
+- [Knox City Council, VIC](https://bincheckau.example/council/knox-vic/): 40 item answers, official guide checked 2026-12-11
+- [Manningham City Council, VIC](https://bincheckau.example/council/manningham-vic/): 44 item answers, official guide checked 2026-12-11
+- [Merri-bek City Council, VIC](https://bincheckau.example/council/merri-bek-vic/): 56 item answers, official guide checked 2026-12-11
+- [Mornington Peninsula Shire, VIC](https://bincheckau.example/council/mornington-peninsula-vic/): 48 item answers, official guide checked 2026-12-11
+- [Wyndham City, VIC](https://bincheckau.example/council/wyndham-vic/): 36 item answers, official guide checked 2026-12-11
+- [Yarra City Council, VIC](https://bincheckau.example/council/yarra-vic/): 55 item answers, official guide checked 2026-12-11
+- [City of Canning, WA](https://bincheckau.example/council/canning-wa/): 34 item answers, official guide checked 2026-12-11
+- [City of Cockburn, WA](https://bincheckau.example/council/cockburn-wa/): 45 item answers, official guide checked 2026-12-11
+- [City of Gosnells, WA](https://bincheckau.example/council/gosnells-wa/): 28 item answers, official guide checked 2026-12-11
+- [City of Joondalup, WA](https://bincheckau.example/council/joondalup-wa/): 28 item answers, official guide checked 2026-12-11
+- [City of Mandurah, WA](https://bincheckau.example/council/mandurah-wa/): 28 item answers, official guide checked 2026-12-11
+- [City of Rockingham, WA](https://bincheckau.example/council/rockingham-wa/): 25 item answers, official guide checked 2026-12-11
+- [City of Stirling, WA](https://bincheckau.example/council/stirling-wa/): 34 item answers, official guide checked 2026-12-11
+- [City of Swan, WA](https://bincheckau.example/council/swan-wa/): 29 item answers, official guide checked 2026-12-11
+- [City of Vincent, WA](https://bincheckau.example/council/city-of-vincent-wa/): 34 item answers, official guide checked 2026-12-10
+- [City of Wanneroo, WA](https://bincheckau.example/council/wanneroo-wa/): 23 item answers, official guide checked 2026-12-11
+
+## Items compared across councils (125)
+
+- [Bandages and band-aids](https://bincheckau.example/item/adhesive-strips/): bin rules in 3 covered councils
+- [Aerosol cans](https://bincheckau.example/item/aerosol-cans/): bin rules in 76 covered councils
+- [Air conditioner (portable)](https://bincheckau.example/item/air-conditioner/): bin rules in 1 covered councils
+- [Aluminium foil](https://bincheckau.example/item/aluminium-foil/): bin rules in 64 covered councils
+- [Aluminium trays](https://bincheckau.example/item/aluminium-trays/): bin rules in 2 covered councils
+- [Animal waste](https://bincheckau.example/item/animal-waste/): bin rules in 61 covered councils
+- [Asbestos](https://bincheckau.example/item/asbestos/): bin rules in 31 covered councils
+- [Balloons](https://bincheckau.example/item/balloons/): bin rules in 4 covered councils
+- [Bamboo plants](https://bincheckau.example/item/bamboo-plants/): bin rules in 1 covered councils
+- [Barbecues](https://bincheckau.example/item/barbecues/): bin rules in 1 covered councils
+- [Batteries](https://bincheckau.example/item/batteries/): bin rules in 84 covered councils
+- [Car batteries](https://bincheckau.example/item/batteries-car/): bin rules in 5 covered councils
+- [Beauty products](https://bincheckau.example/item/beauty-products/): bin rules in 1 covered councils
+- [Bicycles](https://bincheckau.example/item/bicycles/): bin rules in 9 covered councils
+- [BioPak compostable packaging](https://bincheckau.example/item/biopak-packaging/): bin rules in 1 covered councils
+- [Biscuit trays](https://bincheckau.example/item/biscuit-trays/): bin rules in 7 covered councils
+- [Blankets and fabrics](https://bincheckau.example/item/blankets-bedding/): bin rules in 5 covered councils
+- [Blister packs](https://bincheckau.example/item/blister-packs/): bin rules in 24 covered councils
+- [Books](https://bincheckau.example/item/books/): bin rules in 23 covered councils
+- [Bottles (glass, plastic, metal)](https://bincheckau.example/item/bottles/): bin rules in 3 covered councils
+- [Bricks](https://bincheckau.example/item/bricks/): bin rules in 7 covered councils
+- [Bricks, concrete, soil, rubble, tiles](https://bincheckau.example/item/bricks-rubble/): bin rules in 1 covered councils
+- [Bubble wrap](https://bincheckau.example/item/bubble-wrap/): bin rules in 1 covered councils
+- [Cameras](https://bincheckau.example/item/cameras/): bin rules in 5 covered councils
+- [Candles](https://bincheckau.example/item/candles/): bin rules in 1 covered councils
+- [Cardboard](https://bincheckau.example/item/cardboard/): bin rules in 83 covered councils
+- [Carpet and textiles](https://bincheckau.example/item/carpet-rugs/): bin rules in 11 covered councils
+- [Cellophane](https://bincheckau.example/item/cellophane/): bin rules in 1 covered councils
+- [Ceramics](https://bincheckau.example/item/ceramics/): bin rules in 61 covered councils
+- [Chemicals](https://bincheckau.example/item/chemicals/): bin rules in 75 covered councils
+- [Christmas tree](https://bincheckau.example/item/christmas-tree/): bin rules in 8 covered councils
+- [Cigarette butts](https://bincheckau.example/item/cigarette-butts/): bin rules in 11 covered councils
+- [Cling wrap](https://bincheckau.example/item/cling-wrap/): bin rules in 31 covered councils
+- [Clothing and shoes](https://bincheckau.example/item/clothing-shoes/): bin rules in 1 covered councils
+- [Clothing and textiles](https://bincheckau.example/item/clothing-textiles/): bin rules in 75 covered councils
+- [Coffee cups](https://bincheckau.example/item/coffee-cups/): bin rules in 54 covered councils
+- [Coffee pods](https://bincheckau.example/item/coffee-pods/): bin rules in 29 covered councils
+- [Concrete](https://bincheckau.example/item/concrete/): bin rules in 1 covered councils
+- [Cooking oil](https://bincheckau.example/item/cooking-oil/): bin rules in 37 covered councils
+- [Broken crockery](https://bincheckau.example/item/crockery/): bin rules in 9 covered councils
+- [Detergent bottles](https://bincheckau.example/item/detergent-bottles/): bin rules in 19 covered councils
+- [Broken glassware](https://bincheckau.example/item/drinking-glasses/): bin rules in 46 covered councils
+- [CDs and DVDs](https://bincheckau.example/item/dvds/): bin rules in 9 covered councils
+- [E-waste](https://bincheckau.example/item/e-waste/): bin rules in 83 covered councils
+- [Eye glasses](https://bincheckau.example/item/eyeglasses/): bin rules in 2 covered councils
+- [Fabric](https://bincheckau.example/item/fabric/): bin rules in 1 covered councils
+- [Firm plastics](https://bincheckau.example/item/firm-plastics/): bin rules in 1 covered councils
+- [Flowers](https://bincheckau.example/item/flowers/): bin rules in 46 covered councils
+- [Fluorescent lights](https://bincheckau.example/item/fluorescent-tubes/): bin rules in 3 covered councils
+- [Foam](https://bincheckau.example/item/foam/): bin rules in 5 covered councils
+- [Food scraps](https://bincheckau.example/item/food-scraps/): bin rules in 84 covered councils
+- [Furniture](https://bincheckau.example/item/furniture/): bin rules in 37 covered councils
+- [Garden waste](https://bincheckau.example/item/garden-waste/): bin rules in 60 covered councils
+- [Gas bottles](https://bincheckau.example/item/gas-bottles/): bin rules in 73 covered councils
+- [General waste](https://bincheckau.example/item/general-waste/): bin rules in 2 covered councils
+- [Glass bottles and jars](https://bincheckau.example/item/glass-bottles-jars/): bin rules in 83 covered councils
+- [Glass containers](https://bincheckau.example/item/glass-containers/): bin rules in 1 covered councils
+- [Grass clippings](https://bincheckau.example/item/grass-clippings/): bin rules in 68 covered councils
+- [Ashes](https://bincheckau.example/item/hot-ashes/): bin rules in 5 covered councils
+- [Ice cream tubs](https://bincheckau.example/item/ice-cream-containers/): bin rules in 6 covered councils
+- [Jar and bottle lids](https://bincheckau.example/item/jars-lids/): bin rules in 2 covered councils
+- [Large logs, stumps, oversized branches](https://bincheckau.example/item/large-logs/): bin rules in 1 covered councils
+- [Leaves](https://bincheckau.example/item/leaves/): bin rules in 56 covered councils
+- [Light bulbs](https://bincheckau.example/item/light-bulbs/): bin rules in 3 covered councils
+- [Fluorescent globes](https://bincheckau.example/item/light-globes/): bin rules in 60 covered councils
+- [Loose bark](https://bincheckau.example/item/loose-bark/): bin rules in 1 covered councils
+- [Loose dirt or fill](https://bincheckau.example/item/loose-dirt/): bin rules in 1 covered councils
+- [Magazines](https://bincheckau.example/item/magazines/): bin rules in 43 covered councils
+- [Mattresses](https://bincheckau.example/item/mattresses/): bin rules in 56 covered councils
+- [Meat trays](https://bincheckau.example/item/meat-trays/): bin rules in 33 covered councils
+- [Medicines](https://bincheckau.example/item/medicines/): bin rules in 23 covered councils
+- [Metal containers](https://bincheckau.example/item/metal-containers/): bin rules in 1 covered councils
+- [Cutlery (metal)](https://bincheckau.example/item/metal-cutlery/): bin rules in 1 covered councils
+- [Milk and juice cartons](https://bincheckau.example/item/milk-juice-cartons/): bin rules in 50 covered councils
+- [Mirrors](https://bincheckau.example/item/mirrors/): bin rules in 4 covered councils
+- [Mobile phones](https://bincheckau.example/item/mobile-phones/): bin rules in 16 covered councils
+- [Motor oil](https://bincheckau.example/item/motor-oil/): bin rules in 44 covered councils
+- [Nappies](https://bincheckau.example/item/nappies/): bin rules in 79 covered councils
+- [Newspapers](https://bincheckau.example/item/newspapers/): bin rules in 36 covered councils
+- [Noxious weeds](https://bincheckau.example/item/noxious-weeds/): bin rules in 1 covered councils
+- [Paint](https://bincheckau.example/item/paint/): bin rules in 70 covered councils
+- [Paint tins](https://bincheckau.example/item/paint-tins/): bin rules in 23 covered councils
+- [Palm fronds](https://bincheckau.example/item/palm-fronds/): bin rules in 7 covered councils
+- [Paper](https://bincheckau.example/item/paper/): bin rules in 73 covered councils
+- [Paper and cardboard](https://bincheckau.example/item/paper-cardboard/): bin rules in 7 covered councils
+- [Paper towel and tissues](https://bincheckau.example/item/paper-towel/): bin rules in 6 covered councils
+- [Pizza boxes](https://bincheckau.example/item/pizza-boxes/): bin rules in 56 covered councils
+- [Plant pots](https://bincheckau.example/item/plant-pots/): bin rules in 31 covered councils
+- [Plastic bags](https://bincheckau.example/item/plastic-bags/): bin rules in 66 covered councils
+- [Plastic bottles and containers](https://bincheckau.example/item/plastic-bottles/): bin rules in 23 covered councils
+- [Plastic bottles and containers](https://bincheckau.example/item/plastic-bottles-containers/): bin rules in 58 covered councils
+- [Plastic containers, codes 1, 2 and 5](https://bincheckau.example/item/plastic-containers/): bin rules in 1 covered councils
+- [Cutlery (plastic)](https://bincheckau.example/item/plastic-cutlery/): bin rules in 1 covered councils
+- [Plastic strapping, packing tape](https://bincheckau.example/item/plastic-strapping/): bin rules in 2 covered councils
+- [Polystyrene](https://bincheckau.example/item/polystyrene/): bin rules in 82 covered councils
+- [Prams and strollers](https://bincheckau.example/item/prams/): bin rules in 1 covered councils
+- [Printer cartridges](https://bincheckau.example/item/printer-cartridges/): bin rules in 5 covered councils
+- [Pyrex](https://bincheckau.example/item/pyrex/): bin rules in 29 covered councils
+- [Sharps](https://bincheckau.example/item/sharps/): bin rules in 5 covered councils
+- [Shoes](https://bincheckau.example/item/shoes/): bin rules in 20 covered councils
+- [Shredded paper](https://bincheckau.example/item/shredded-paper/): bin rules in 50 covered councils
+- [Small branches](https://bincheckau.example/item/small-branches/): bin rules in 52 covered councils
+- [Small plants](https://bincheckau.example/item/small-plants/): bin rules in 1 covered councils
+- [Smoke detectors](https://bincheckau.example/item/smoke-detectors/): bin rules in 28 covered councils
+- [Soft plastics](https://bincheckau.example/item/soft-plastics/): bin rules in 79 covered councils
+- [Soil and rock](https://bincheckau.example/item/soil/): bin rules in 3 covered councils
+- [Steel and aluminium cans](https://bincheckau.example/item/steel-aluminium-cans/): bin rules in 79 covered councils
+- [Tea and coffee (loose)](https://bincheckau.example/item/tea-bags/): bin rules in 40 covered councils
+- [Tetra Pak cartons](https://bincheckau.example/item/tetra-pak-cartons/): bin rules in 42 covered councils
+- [Tissues](https://bincheckau.example/item/tissues/): bin rules in 42 covered councils
+- [Tissues and paper towel](https://bincheckau.example/item/tissues-paper-towel/): bin rules in 13 covered councils
+- [Toothbrushes](https://bincheckau.example/item/toothbrushes/): bin rules in 1 covered councils
+- [Toys](https://bincheckau.example/item/toys/): bin rules in 4 covered councils
+- [Treated timber](https://bincheckau.example/item/treated-timber/): bin rules in 5 covered councils
+- [Car tyres](https://bincheckau.example/item/tyres/): bin rules in 44 covered councils
+- [Waxed cardboard](https://bincheckau.example/item/waxed-cardboard/): bin rules in 9 covered councils
+- [Greaseproof, baking and waxed paper](https://bincheckau.example/item/waxed-paper/): bin rules in 1 covered councils
+- [Weeds](https://bincheckau.example/item/weeds/): bin rules in 54 covered councils
+- [White goods](https://bincheckau.example/item/white-goods/): bin rules in 3 covered councils
+- [Whitegoods](https://bincheckau.example/item/whitegoods/): bin rules in 27 covered councils
+- [Window glass](https://bincheckau.example/item/window-glass/): bin rules in 34 covered councils
+- [Plastic wrappers](https://bincheckau.example/item/wrappers/): bin rules in 6 covered councils
+- [X-rays](https://bincheckau.example/item/x-rays/): bin rules in 1 covered councils
+- [Yoghurt and food tubs](https://bincheckau.example/item/yoghurt-containers/): bin rules in 6 covered councils
+- [Zip-lock bags](https://bincheckau.example/item/zip-lock-bags/): bin rules in 2 covered councils
+
+## Key pages
+
+- [Find an item](https://bincheckau.example/): search item answers by council
+- [Coverage map](https://bincheckau.example/coverage/): which councils are covered
+- [About and data sources](https://bincheckau.example/about/): sourcing method and official sources
+- [Sitemap](https://bincheckau.example/sitemap.xml): every council, item, and council-item page
